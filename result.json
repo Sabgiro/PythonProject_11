@@ -1,0 +1,53 @@
+[
+    {
+        "repository_url": "https://github.com/aburjg/k.py",
+        "keywords": [
+            "eval",
+            "python"
+        ],
+        "module_name": "k.py",
+        "module_url": "https://github.com/aburjg/k.py/blob/a05813522ee5939542cc0a7ab3e99e4f47471f5b/k.py",
+        "unsafe_code_type": "eval",
+        "status": "Потенциально опасен",
+        "matched_lines": [
+            "if T(y[0],\"[\"): y = [eval(i,env) for i in y[0][1]]        # y's",
+            "elif T(x,\"{\"): fun = lambda *args: eval(x[1][0], env | dict(zip('xyz', args))); return fun if not y else fun(*y)",
+            "if i == len(x)-1: r, i = eval(x[i][1][0], env=env) if T(x[i],\"(\") else x[i][1] if T(x[i],'\"') else s(x[i],False), i-1",
+            "if I(ll, (list, tuple)): r, i = apply(apply(l, left if x[i] in \"\\\\\" else right, env=env), eval([ll],env=env), r, env=env), i-3",
+            "else: args = [ll,l] if T(l,\"[\") else [l]; r, i = apply(s(x[i]),eval(args,env=env),r,env=env), i-1-len(args)",
+            "k=lambda x:[eval(i)for i in p(t(x))][-1:][0]"
+        ]
+    },
+    {
+        "repository_url": "https://github.com/GaetanFrejoux/AoC_2023",
+        "keywords": [
+            "eval",
+            "python"
+        ],
+        "module_name": "2.py",
+        "module_url": "https://github.com/GaetanFrejoux/AoC_2023/blob/58d7d261127616362cb2bf49fa6ef4baa93abd53/2.py",
+        "unsafe_code_type": "eval",
+        "status": "Потенциально опасен",
+        "matched_lines": [
+            "total = total + eval(line)"
+        ]
+    },
+    {
+        "repository_url": "https://github.com/arshanshk2/predict-the-gender",
+        "keywords": [
+            "eval",
+            "python"
+        ],
+        "module_name": "a.py",
+        "module_url": "https://github.com/arshanshk2/predict-the-gender/blob/9f19a62576f8e314cb1e10ac6534034c29a20825/a.py",
+        "unsafe_code_type": "eval",
+        "status": "Потенциально опасен",
+        "matched_lines": [
+            "eval(ypred1,y_test)",
+            "eval(ypred2,y_test)",
+            "eval(ypred3,y_test)",
+            "eval(ypred4,y_test)",
+            "eval(ypred5,y_test)"
+        ]
+    }
+]
