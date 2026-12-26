@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Парсер GitHub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <header>
+        <h1>Парсер GitHub</h1>
+        <nav>
+            <a href='/'>Главная</a>
+            <a href='/form'>Форма</a>
+            <a href='/contacts'>Контакты</a>
+            <a href="/hh_founder">парсер вакансий HH</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Анализ кода</h2>
+        <p>Это учебный проект с инструментами для GitHub. На странице формы можно проверить Python-код на GitHub на наличие вызовов eval. Найденные совпадения отмечаются как потенциально опасные, но сами по себе не доказывают наличие уязвимости — результат нужно проверить.</p>
+    </main>
+
+    <footer>
+        <p>Учебный проект по работе с Python и GitHub. Найденные вызовы eval — это предварительные совпадения, а не подтверждение уязвимости. Автор: Савелий Tour1st.</p>
+    </footer>
+</body>
+</html>
