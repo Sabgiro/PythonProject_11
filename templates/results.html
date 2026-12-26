@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Результаты поиска</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+ <header>
+     <nav>
+         <a href="/">Главная</a>
+         <a href='/form'>Форма</a>
+         <a href="/contacts">Контакты</a>
+     </nav>
+ </header>
+<main>
+    <h1>Результаты поиска</h1>
+    <p>Найдено файлов с совпадениями: {{ results|length }}</p>
+    {% for item in results %}
+        <p>
+            <a href="{{ item['module_url'] }}">{{ item['module_name'] }}</a>
+        </p>
+    {% endfor %}
+</main>
+</body>
+</html>

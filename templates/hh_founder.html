@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+      Парсер HH:
+    </title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+      <h1>Парсер вакансий HeadHunter</h1>
+      <nav>
+        <a href='/'>Главная</a>
+        <a href="/form">Форма</a>
+        <a href="/contacts">контакты</a>
+        <a href="/hh_founder">Парсер HeadHunter</a>
+      </nav>
+    </header>
+    <main>
+        <h2>Поиск вакансий HH</h2>
+        <p>Поиск HH временно не подключён: для работы нужен доступ к API. Эта страница показывает, какие параметры нужны для поиска.</p>
+      <form>
+        <label for="hh_query">Что ищем:</label>
+        <input
+          type="text"
+          id="hh_query"
+          name="hh_query"
+          placeholder="Python-разработчик">
+        <label for="hh_area">Город или регион:</label>
+        <input
+          type="text"
+          id="hh_area"
+          name="hh_area"
+          placeholder="Москва">
+      </form>
+    </main>
+</body>
+</html>
